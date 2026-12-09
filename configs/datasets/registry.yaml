@@ -1,0 +1,23 @@
+schema_version: 1
+entries:
+- id: coco2017
+  display_name: MS COCO 2017
+  status: registered
+  aliases: []
+  family: multilabel
+  class_path: mlae.datasets.coco2017:COCO2017
+  relative_root: coco2017
+- id: voc2012
+  display_name: PASCAL VOC 2012
+  status: registered
+  aliases: []
+  family: multilabel
+  class_path: mlae.datasets.voc:Voc2012Classification
+  relative_root: voc2012
+- id: mlrsnet
+  display_name: MLRSNet
+  status: registered
+  aliases: []
+  family: multilabel
+  class_path: mlae.datasets.mlrsnet:MLRSNet
+  relative_root: mlrsnet

@@ -1,0 +1,47 @@
+{
+  "name": "CEC 2027 Track 2 - label-only",
+  "models": [
+    "mlliw",
+    "mlgcn",
+    "mldecoder",
+    "q2l"
+  ],
+  "datasets": [
+    "coco2017",
+    "voc2012",
+    "mlrsnet"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "target_type": "random",
+  "target_spec": {
+    "attack_type": "targeted",
+    "mode": "random",
+    "hide_count": 1,
+    "add_count": 1,
+    "preserve_others": true,
+    "seed": 1234
+  },
+  "min_flips": 1,
+  "access": "decision_based",
+  "task": "classification",
+  "threshold": 0.5,
+  "norm": "l2",
+  "epsilon": 77.596,
+  "max_eval": 10000,
+  "samples": 200,
+  "image_size": 448,
+  "sample_seed": 2027,
+  "images_root": "competition/2027/images",
+  "targets_root": "competition/2027/targets"
+}

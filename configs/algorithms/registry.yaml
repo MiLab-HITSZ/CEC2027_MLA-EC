@@ -1,0 +1,20 @@
+schema_version: 1
+entries:
+- id: differential_evolution
+  class_path: mlae.algorithms.differential_evolution:DifferentialEvolution
+  access: score_based
+  tasks:
+  - classification
+  - ranking
+  options: &id001
+    population_size: int
+    mutation: number
+    crossover: number
+  version: '1'
+- id: cec2027_example_decision_de
+  class_path: mlae.benchmarks.cec2027.example.run_de:DecisionDifferentialEvolution
+  access: decision_based
+  tasks:
+  - classification
+  options: *id001
+  version: '1'

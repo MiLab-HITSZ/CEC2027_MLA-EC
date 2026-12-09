@@ -1,0 +1,238 @@
+schema_version: 2
+entries:
+- id: ml_decoder
+  status: source_only_archived
+  family: standard_multilabel
+  aliases: []
+  datasets:
+  - voc2012
+  checkpoint_keys: []
+  legacy_source_relative: mlae.models/standard_multilabel/ml_decoder
+  inference:
+    type: standard_multilabel
+    directory: src/mlae/models/standard_multilabel/ml_decoder
+    runtime: src/mlae/models/standard_multilabel/ml_decoder/runtime
+    train_example: src/mlae/models/standard_multilabel/ml_decoder/train_example
+    declared_datasets:
+    - coco
+    - voc2007
+    - voc2012
+    - foodseg103
+    source:
+      host: hits_2
+      project: archived-provenance
+      notes: COCO代码支持TResNet-M/L/XL;FoodSeg103使用OpenImages TResNet-L权重初始化
+  inference_status: source_only
+- id: ml_gcn
+  status: ported_functional_only
+  family: standard_multilabel
+  aliases:
+  - mlgcn
+  - mlgcn_ncen
+  datasets:
+  - coco2017
+  - voc2012
+  checkpoint_keys:
+  - checkpoints/legacy_repository/ml_gcn/coco/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/coco2017/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/nuswide/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/voc2007/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/voc2007/ncen/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/voc2007/ncen/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/voc2007/ncen/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/voc2012/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/voc2012/ncen/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/voc2012/ncen/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_gcn/voc2012/ncen/member_2.pth.tar
+  legacy_source_relative: mlae.models/standard_multilabel/ml_gcn
+  inference:
+    type: standard_multilabel
+    directory: src/mlae/models/standard_multilabel/ml_gcn
+    runtime: src/mlae/models/standard_multilabel/ml_gcn/runtime
+    train_example: src/mlae/models/standard_multilabel/ml_gcn/train_example
+    declared_datasets:
+    - coco
+    - coco2017
+    - nuswide
+    - voc2007
+    - voc2012
+    source:
+      host: hits_2
+      project: archived-provenance
+      notes: 训练/推理需注意标签图和词向量
+    methods:
+      ncen:
+        runtime: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_gcn/runtime/methods/ncen
+        train_example: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_gcn/train_example/ncen
+        aliases:
+        - mlgcn_ncen
+  inference_status: checkpoint_available
+- id: ml_liw
+  status: ported_functional_only
+  family: standard_multilabel
+  aliases:
+  - mlliw
+  - mlliw_ncen
+  - mlliw_adp
+  - mlliw_gal
+  - mlliw_gpmr
+  datasets:
+  - coco2017
+  - voc2012
+  checkpoint_keys:
+  - checkpoints/legacy_repository/ml_liw/coco/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_liw/coco/ncen/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/coco/ncen/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/coco/ncen/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/coco2017/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_liw/nuswide/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_liw/nuswide/ncen/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/nuswide/ncen/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/nuswide/ncen/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/adp/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/adp/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/adp/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/gal/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/gal/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/gal/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/gpmr/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/gpmr/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/gpmr/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/ncen/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/ncen/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2007/ncen/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/adp/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/adp/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/adp/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/gal/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/gal/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/gal/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/gpmr/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/gpmr/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/gpmr/member_2.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/model_best.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/ncen/member_0.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/ncen/member_1.pth.tar
+  - checkpoints/legacy_repository/ml_liw/voc2012/ncen/member_2.pth.tar
+  legacy_source_relative: mlae.models/standard_multilabel/ml_liw
+  inference:
+    type: standard_multilabel
+    directory: src/mlae/models/standard_multilabel/ml_liw
+    runtime: src/mlae/models/standard_multilabel/ml_liw/runtime
+    train_example: src/mlae/models/standard_multilabel/ml_liw/train_example
+    declared_datasets:
+    - coco
+    - coco2017
+    - nuswide
+    - voc2007
+    - voc2012
+    source:
+      host: hits_2
+      project: archived-provenance
+      notes: 标准模型
+    methods:
+      ncen:
+        runtime: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_liw/runtime/methods/ncen
+        train_example: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_liw/train_example/ncen
+        aliases:
+        - mlliw_ncen
+      adp:
+        runtime: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_liw/runtime/methods/adp
+        train_example: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_liw/train_example/adp
+        aliases:
+        - mlliw_adp
+      gal:
+        runtime: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_liw/runtime/methods/gal
+        train_example: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_liw/train_example/gal
+        aliases:
+        - mlliw_gal
+      gpmr:
+        runtime: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_liw/runtime/methods/gpmr
+        train_example: recycle_code/legacy_training/src/mlae/models/standard_multilabel/ml_liw/train_example/gpmr
+        aliases:
+        - mlliw_gpmr
+  inference_status: checkpoint_available
+- id: query2labels
+  status: source_only_archived
+  family: standard_multilabel
+  aliases: []
+  datasets: []
+  checkpoint_keys: []
+  legacy_source_relative: mlae.models/standard_multilabel/query2labels
+  inference:
+    type: standard_multilabel
+    directory: src/mlae/models/standard_multilabel/query2labels
+    runtime: src/mlae/models/standard_multilabel/query2labels/runtime
+    train_example: src/mlae/models/standard_multilabel/query2labels/train_example
+    declared_datasets:
+    - coco
+    - foodseg103
+    source:
+      host: hits_2
+      project: archived-provenance
+      notes: COCO2014 source plus FoodSeg103 image-level multilabel training adapter
+  inference_status: source_only
+benchmark_profiles:
+  cec2027:
+    image_size: 448
+    split: val
+    checkpoint_root: checkpoints/best
+    data_root: datasets/raw/legacy_repo_data
+    minimum_checkpoint_bytes: 1048576
+    models:
+      mlliw:
+        model_id: ml_liw
+        datasets:
+        - coco2017
+        - voc2012
+        - mlrsnet
+        output_modes:
+          default: probabilities
+          mlrsnet: logits
+        input_normalization_by_dataset:
+          coco2017: imagenet_internal
+          voc2012: minus_one_to_one_internal
+          mlrsnet: minus_one_to_one_internal
+      mlgcn:
+        model_id: ml_gcn
+        datasets:
+        - coco2017
+        - voc2012
+        - mlrsnet
+        output_modes:
+          default: probabilities
+          mlrsnet: logits
+        input_normalization: imagenet_internal
+        dataset_requirements:
+          mlrsnet:
+            graph_relative: processed/mlrsnet/ml_gcn/train_only_4757cb2f8c09cf4d85bb
+      mldecoder:
+        model_id: ml_decoder
+        datasets:
+        - coco2017
+        - voc2012
+        - mlrsnet
+        output_modes:
+          default: logits
+        input_normalization: raw_0_1
+      q2l:
+        model_id: query2labels
+        datasets:
+        - coco2017
+        - voc2012
+        - mlrsnet
+        output_modes:
+          default: logits
+        input_normalization: imagenet_external
+        dataset_transform: resize_tensor
+runtime_adapters:
+  ml_gcn: mlae.models.standard_multilabel.ml_gcn.runtime.adapter
+  ml_liw: mlae.models.standard_multilabel.ml_liw.runtime.adapter
+  ml_decoder: mlae.models.standard_multilabel.ml_decoder.runtime.adapter
+  query2labels: mlae.models.standard_multilabel.query2labels.runtime.adapter
+checkpoint_adapters:
+  ml_gcn: mlae.models.standard_multilabel.ml_gcn.runtime.checkpoint
+  ml_liw: mlae.models.standard_multilabel.ml_liw.runtime.checkpoint
+  ml_decoder: mlae.models.standard_multilabel.ml_decoder.runtime.checkpoint
+  query2labels: mlae.models.standard_multilabel.query2labels.runtime.checkpoint

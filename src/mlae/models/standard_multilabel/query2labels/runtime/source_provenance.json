@@ -1,0 +1,247 @@
+{
+  "name": "Query2Labels",
+  "id": "query2labels",
+  "source_host": "hits_2",
+  "source_root": "/home/lyj/query2labels",
+  "datasets_evidence": "COCO2014 training/config; no confirmed local task checkpoint",
+  "independent_architecture": true,
+  "status": "source_only",
+  "copied_files": [
+    {
+      "path": "README.md",
+      "sha256": "0085046dd4f287ad88dc1f9b766acdc4245f4672cdf11e49b3ea4b051c829cc4",
+      "bytes": 7319
+    },
+    {
+      "path": "main_mlc.py",
+      "sha256": "a94bb0a44a6f7d4f6836beb79b7cae52534885f451191dc8030510a02ae612cb",
+      "bytes": 29351
+    },
+    {
+      "path": "train_8gpu.sh",
+      "sha256": "cdcfb755d4c93db9e09679bde05d957fcebde5e8121f7c44503dada96619d241",
+      "bytes": 1035
+    },
+    {
+      "path": "q2l_infer.py",
+      "sha256": "3af058b3a1891d1c5b8626199f01b5948f0cd35b30bdbbac220732ae4c9e2da4",
+      "bytes": 15482
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "5baa259ffd1a975780869d7d2925212224c92206cefb96fb2bf0b146650e5029",
+      "bytes": 1160
+    },
+    {
+      "path": "_init_paths.py",
+      "sha256": "a3216cac523a07b42bd2090daa3850512b74b79313ce161c229b4ba295f94111",
+      "bytes": 336
+    },
+    {
+      "path": "requirments.txt",
+      "sha256": "32b5195b012567047f067faffa5742d4146e6a89f2bb1b690964e2d098d3a289",
+      "bytes": 39
+    },
+    {
+      "path": "output/q2l_r101_448/log.txt",
+      "sha256": "329ecfd2bf822d6890a318de7ea7f9ee56407dcd8e0600de5c4d7cbb05338f0a",
+      "bytes": 33957
+    },
+    {
+      "path": "output/q2l_r101_448/config.json",
+      "sha256": "240ce88d94c814b6e8f384bbcbc7c5ce493841a903b36cf40dc821c0dc45bd4b",
+      "bytes": 1095
+    },
+    {
+      "path": "lib/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "lib/dataset/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "lib/dataset/cocodataset.py",
+      "sha256": "aacde8dba51b7918a47285d8227c4b5b8ff3888a3f1171f6363ab83f5596fa48",
+      "bytes": 3283
+    },
+    {
+      "path": "lib/dataset/get_dataset.py",
+      "sha256": "cc49932c369d2320c932d60eec519cc56a3a14679557b56c9f0460b20dfece17",
+      "bytes": 2511
+    },
+    {
+      "path": "lib/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "lib/utils/cutout.py",
+      "sha256": "5d80a7618360ab2b500ccc6cf8f4b3400546f73b7e278481dd523888d2750c94",
+      "bytes": 3829
+    },
+    {
+      "path": "lib/utils/logger.py",
+      "sha256": "0e580567ee26b833efa6180c2521ae410377796e6aa65c3c89e50f56e14cb4d4",
+      "bytes": 3411
+    },
+    {
+      "path": "lib/utils/misc.py",
+      "sha256": "c3149d023ae2aece440183eaa9b323d74a870bb1d604f7d8abcc551e4d2a3171",
+      "bytes": 15006
+    },
+    {
+      "path": "lib/utils/metric.py",
+      "sha256": "6e2cb472786f246fccb04fd6f20f172ef785dcdc71a2d686057b1bb2beca5951",
+      "bytes": 1877
+    },
+    {
+      "path": "lib/utils/slio.py",
+      "sha256": "972f4d26e0547db199fae44f720b5e9df990879fe4b20943062e534cec4f3f86",
+      "bytes": 5575
+    },
+    {
+      "path": "lib/utils/slconfig.py",
+      "sha256": "a2e4c7fe8212f78ca330458285a4c88a7fbf1a8e2c670a7955e4285b846e5996",
+      "bytes": 15360
+    },
+    {
+      "path": "lib/models/__init__.py",
+      "sha256": "fcc48ec7339c6ae9cd2c72b58e24e05ee80170adbd0d3e5c7e752710ec1a8f30",
+      "bytes": 257
+    },
+    {
+      "path": "lib/models/tresnet2/__init__.py",
+      "sha256": "5838b852fb074658e88cfab04b9cec0caa63d0b6c2244bda1ff2efd56325833f",
+      "bytes": 90
+    },
+    {
+      "path": "lib/models/tresnet2/tresnet_sync.py",
+      "sha256": "96b7854c0c0c7a692e4abd67932939714aeeabfeda21b8c98c4e6c8c0f4691a7",
+      "bytes": 9740
+    },
+    {
+      "path": "lib/models/tresnet2/layers/anti_aliasing.py",
+      "sha256": "a4a08bcfe9e8a8d26856644f1896ad1d86731f22e73337f135b86dd700dc7de9",
+      "bytes": 2151
+    },
+    {
+      "path": "lib/models/tresnet2/layers/general_layers.py",
+      "sha256": "365d328fc3cc2b9c32b1b9863c6b332ac61d72311b586802ec687cb52170cdcb",
+      "bytes": 3114
+    },
+    {
+      "path": "lib/models/tresnet2/layers/avg_pool.py",
+      "sha256": "e3c8ed464385bbdff34cb8531b3866ebb6798a8cddab7a074c2172c3ac973aa6",
+      "bytes": 554
+    },
+    {
+      "path": "lib/models/tresnet/__init__.py",
+      "sha256": "0812ba607cc0bc0af9f8079d885647110a9b3049ed8b6eb25c1c97ef1c683d8b",
+      "bytes": 147
+    },
+    {
+      "path": "lib/models/tresnet/tresnet_sync.py",
+      "sha256": "f2ece54f78307b7efc68f3580a87460bcc0d3f31203d32d78dc44b19fa88a111",
+      "bytes": 10583
+    },
+    {
+      "path": "lib/models/tresnet/layers/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "lib/models/tresnet/layers/anti_aliasing.py",
+      "sha256": "ddc7a5b3b514088018eca55d4387f3bbd6e72917679c4e5e667869123eb39dfc",
+      "bytes": 2095
+    },
+    {
+      "path": "lib/models/tresnet/layers/general_layers.py",
+      "sha256": "ae5ad1c52a068f30891bbb8458a8c6b62cbc6895362b8537458fbeece17b94d2",
+      "bytes": 3079
+    },
+    {
+      "path": "lib/models/tresnet/layers/avg_pool.py",
+      "sha256": "7b1c2dc1b48db16d3f1f6941bdb398eeed68108c43ebb3f27f79699f0c105c06",
+      "bytes": 498
+    },
+    {
+      "path": "lib/models/query2label.py",
+      "sha256": "8419d6589ce66c9b2ac7a9bf87781a9045eff201a27bf352081278a17a22de38",
+      "bytes": 3724
+    },
+    {
+      "path": "lib/models/cls_cvt/__init__.py",
+      "sha256": "7bd2627fe6ef270e9a05ab8eb95010305fb52874bd7acfaef09f29902ca9bcf6",
+      "bytes": 30
+    },
+    {
+      "path": "lib/models/cls_cvt/cvt-13-224x224.yaml",
+      "sha256": "f314e9ad02c0d39df8a1df799fa2b94035dc3e174b631680ede1d5bd46a1b0c2",
+      "bytes": 1779
+    },
+    {
+      "path": "lib/models/cls_cvt/cvt-w24-384x384.yaml",
+      "sha256": "72031d5f0784f603f816814acd9cf103d59b48a4e9613504db087f8f4ce177a8",
+      "bytes": 1805
+    },
+    {
+      "path": "lib/models/cls_cvt/cvt-21-384x384.yaml",
+      "sha256": "0e8f5c667f7ce3eede1aaa44ef155a7b026d231ccae0aa59d5d0d83eaf009cec",
+      "bytes": 1801
+    },
+    {
+      "path": "lib/models/cls_cvt/cvt-21-224x224.yaml",
+      "sha256": "01bb45aa4e564a9c857523fdc12416e4f0dfbf7944c7a7c9ec3920ccb2ef5d78",
+      "bytes": 1805
+    },
+    {
+      "path": "lib/models/cls_cvt/cls_cvt.py",
+      "sha256": "9e50b1c9cb0ac676d26ff314b6bafd83e285cc8ab7f612cbc4811c9e85d3b29b",
+      "bytes": 22228
+    },
+    {
+      "path": "lib/models/cls_cvt/cvt-13-384x384.yaml",
+      "sha256": "763eb51934fa4770ef8381d68aa9ecb7789ffc9c80238105474fdd5fefb8fa93",
+      "bytes": 1801
+    },
+    {
+      "path": "lib/models/swin_transformer.py",
+      "sha256": "80b02579efc8a00574f67b38a8e506df6c7df9796f7a485314b2f9c4d6a11ce2",
+      "bytes": 26121
+    },
+    {
+      "path": "lib/models/resnet.py",
+      "sha256": "8006a8256c891833b697ac270ae0ab075542e157c4d7c1cd754cf7ed9f081b7b",
+      "bytes": 14485
+    },
+    {
+      "path": "lib/models/aslloss.py",
+      "sha256": "5fd7cd673ab6b90e0567bf1aa32b3812716336b948e9445943474298fdb82669",
+      "bytes": 4440
+    },
+    {
+      "path": "lib/models/backbone.py",
+      "sha256": "933ff8966280a1fbb4c416a7749326ce311a07498730e2e5e257a2885dd3ad56",
+      "bytes": 8779
+    },
+    {
+      "path": "lib/models/position_encoding.py",
+      "sha256": "81a6b59c89d504421242d7968e90ff96e18cb33d90d7a7534d9b7a381f7efb74",
+      "bytes": 2883
+    },
+    {
+      "path": "lib/models/transformer.py",
+      "sha256": "cef06721266f47d4ed681d6d8ead1ceb3401d12b7a02747526cf5be4a012c26a",
+      "bytes": 14910
+    }
+  ],
+  "archived_relative_root": "ml_model/imported_sources/source_archives/standard_multilabel/query2labels",
+  "runtime_verified": false,
+  "organized_runtime": "/home/dyy/code/MLAE_competition/ml_model/standard_multilabel/query2labels/runtime",
+  "organized_readers": "/home/dyy/code/MLAE_competition/dataset/readers/query2labels",
+  "source_snapshot_location": "Original full sources preserved in .codex_backups/model_runtime_20261017_204407/code_before.tar.gz",
+  "copied_files_kind": "Historical original-source manifest; active files have been reorganized."
+}
