@@ -34,6 +34,8 @@ MLAE_COMPetition_cec2027_resources/
     └── targets/<dataset>/<model>/    # labels, masks, indices, and manifest.json
 ```
 
+资源文件路径：[Google Drive](https://drive.google.com/file/d/1EOUpiZdruGX3vINbq8oj5UDSG7HpslSH/view?usp=drive_link)
+
 ### Set the resource directory
 
 Place the resource folder anywhere on your machine and set its full path in `proConfig["data_dir"]` at the top of [`minimal_de.py`](src/mlae/benchmarks/cec2027/example/minimal_de.py).
