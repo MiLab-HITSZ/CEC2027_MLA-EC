@@ -22,7 +22,7 @@ Model IDs are `mlliw`, `mlgcn`, `mldecoder`, and `q2l`. On `ssh_8`, the code and
 ### Resource layout
 
 ```text
-MLAE_COMPetition_cec2027_resources/
+MLAE_competition_cec2027_resources/
 ├── checkpoints/best/<dataset>/<model>/
 │   └── model_best.pth  or  model_best.pth.tar
 ├── datasets/
@@ -34,7 +34,8 @@ MLAE_COMPetition_cec2027_resources/
     └── targets/<dataset>/<model>/    # labels, masks, indices, and manifest.json
 ```
 
-资源文件路径：[Google Drive](https://drive.google.com/file/d/1EOUpiZdruGX3vINbq8oj5UDSG7HpslSH/view?usp=drive_link)
+
+**Download MLAE_competition_cec2027_resources:** [Google Drive](https://drive.google.com/file/d/1EOUpiZdruGX3vINbq8oj5UDSG7HpslSH/view?usp=drive_link\&utm_source=chatgpt.com)
 
 ### Set the resource directory
 
@@ -44,9 +45,7 @@ Place the resource folder anywhere on your machine and set its full path in `pro
 proConfig["data_dir"] = "/home/dyy/code/MLAE_competition_cec2027_resources"
 ```
 
-The example loads the fixed images and targets, matching checkpoints, and ML-GCN graph files from that directory. The bundled manifests refer to checkpoints by paths relative to the resource folder. Preserve checkpoint modification times when copying the folder, for example with `rsync -a`.
-
-On `ssh_8`, the path in the Python example is already set. The other command-line tools find the resource folder automatically when it sits next to the code directory with the same name and an `_resources` suffix.
+The example loads the fixed images and targets, matching checkpoints, and ML-GCN graph files from that directory. The bundled manifests refer to checkpoints by paths relative to the resource folder. 
 
 ## Usage example
 
